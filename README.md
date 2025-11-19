@@ -15,7 +15,6 @@ All lessons are **clean, direct, and fully executable**. Each script includes **
 **Total Lessons:** 30  
 **Goal:** From “Hello World” to full JSON-based automation systems
 
----
 
 ## 🧩 Lesson Structure
 
@@ -52,7 +51,6 @@ All lessons are **clean, direct, and fully executable**. Each script includes **
 | 29 | Final Boss Project | Full JSON User Manager + logging |
 | 30 | Final Boss 2 – Task Manager | JSON task system + logging |
 
----
 
 ## 🧠 Highlights
 
@@ -62,7 +60,6 @@ All lessons are **clean, direct, and fully executable**. Each script includes **
 - **Executable immediately:** every `.py` file is independent  
 - **Structured for GitHub viewing:** readable in browser, runnable locally  
 
----
 
 ## 🛠️ Requirements
 
@@ -70,7 +67,6 @@ All lessons are **clean, direct, and fully executable**. Each script includes **
 - Optional dependency:
   - `watchdog` → `pip install watchdog` (used in Lesson 20)
 
----
 
 ## 🚀 Usage
 
@@ -84,13 +80,13 @@ python 05PythonStringMethods.py
 
 3. Or open the folder in VS Code and press ▶️ Run.
 
- 🧾 License
+##🧾 License
 
 This repository is released as free educational material.
 You may reuse, modify, and share it — just keep the original author name in credit.
 Learning is free. Copying without learning is not.
 
- ⚡ About
+##⚡ About
 
 Created by Tezas
 Network engineer • Developer • Student 

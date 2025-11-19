@@ -80,13 +80,13 @@ python 05PythonStringMethods.py
 
 3. Or open the folder in VS Code and press ▶️ Run.
 
-##🧾 License
+## 🧾 License
 
 This repository is released as free educational material.
 You may reuse, modify, and share it — just keep the original author name in credit.
 Learning is free. Copying without learning is not.
 
-##⚡ About
+## ⚡ About
 
 Created by Tezas
 Network engineer • Developer • Student 

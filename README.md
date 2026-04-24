@@ -91,3 +91,10 @@ Learning is free. Copying without learning is not.
 Created by Tezas
 Network engineer • Developer • Student 
 Decided that learning Python should be short, structured, and a little bit funny.
+
+## License
+
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
+Licensed under the Apache License 2.0 - see [LICENSE](./LICENSE) and [NOTICE](./NOTICE).  
+Created by [Ioannis (wannabexaker)](https://github.com/wannabexaker) - Attribution required.

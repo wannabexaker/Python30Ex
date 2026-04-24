@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Python30Ex"
+abstract: "Python practice exercises and examples"
+authors:
+  - name: "Ioannis"
+    alias: "wannabexaker"
+    website: "https://github.com/wannabexaker"
+repository-code: "https://github.com/wannabexaker/Python30Ex"
+url: "https://github.com/wannabexaker/Python30Ex"
+license: Apache-2.0
+date-released: "2025-11-09"
+keywords:
+  - "python, education, exercises"
+  - "education, exercises"
